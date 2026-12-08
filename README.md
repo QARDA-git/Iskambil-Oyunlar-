@@ -57,7 +57,7 @@
 
 ### 💻 Bilgisayar (Windows PC)
 **Gereksinimler:** Python 3.10+
-
+Bilgisayar Dosyalarını indirmek içim: [https://github.com/QARDA-git/Iskambil-Oyunlar-/releases/tag/PC]
 Doğrudan `bilgisayar/baslat.bat` dosyasına çift tıklayın.
 
 ---
