@@ -51,21 +51,14 @@
 ## 🚀 Kurulum ve Çalıştırma
 
 ### 📱 Android (Hazır APK — Önerilen)
-1. Hazır imzalı APK dosyasını indirin: [**`android/releases/SanalIskambilOyunlari-v1.0.apk`**](./android/releases/SanalIskambilOyunlari-v1.0.apk) *(Android 7.0+)*
+1. Hazır imzalı APK dosyasını indirin: [https://github.com/QARDA-git/Iskambil-Oyunlar-/releases/tag/Android] *(Android 7.0+)*
 2. Telefonunuzda APK'ya dokunup kurun (gerekirse *"Bilinmeyen kaynaklardan uygulama yükleme"* iznini onaylayın).
 3. Hiçbir ayar yapmadan hemen **Masa Kur (Host)** veya **Kodla Katıl** ile oynayın!
-
-*(Kaynak koddan derlemek isterseniz `android/` klasörünü Android Studio ile açabilir veya `./gradlew assembleDebug` çalıştırabilirsiniz — ayrıntılar [`android/README.md`](./android/README.md) içinde.)*
 
 ### 💻 Bilgisayar (Windows PC)
 **Gereksinimler:** Python 3.10+
 
-```bash
-cd bilgisayar
-pip install -r requirements.txt
-python desktop_app.py
-```
-veya doğrudan `bilgisayar/baslat.bat` dosyasına çift tıklayın.
+Doğrudan `bilgisayar/baslat.bat` dosyasına çift tıklayın.
 
 ---
 
